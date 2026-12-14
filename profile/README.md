@@ -1,3 +1,7 @@
+<a href="https://first-state-ai.udel.edu/">
+  <img src="darse-banner-wide.jpg" alt="FSAII - FinTech Innovation Hub" width="100%">
+</a>
+
 # First State AI Institute
 
 The First State AI Institute (FSAII) at the University of Delaware brings together researchers, educators, students, and partners to develop and apply AI responsibly. We support this work through computing infrastructure, technical expertise, and collaboration across disciplines.
